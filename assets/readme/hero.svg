@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>E-Portfolio — The Kintsugi Odyssey (Aswin K J)</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040814" />
+      <stop offset="100%" stop-color="#0B1328" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8D399" />
+      <stop offset="50%" stop-color="#C5A059" />
+      <stop offset="100%" stop-color="#9A7632" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#28324E" stroke-width="2" />
+
+  <!-- Subtle Kintsugi golden seam across right half -->
+  <path d="M580 420 L650 310 L620 230 L740 165 L710 80 L810 0" stroke="url(#gold)" stroke-width="2.5" stroke-opacity="0.55" stroke-linecap="round" />
+  <path d="M740 165 L860 190 L980 120 L1200 140" stroke="url(#gold)" stroke-width="2" stroke-opacity="0.4" stroke-linecap="round" />
+
+  <!-- Left: Identity & Value -->
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="246" height="36" rx="18" fill="#0F172A" stroke="#C5A059" stroke-width="1.5" />
+    <text x="123" y="24" text-anchor="middle" fill="#E8D399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">THE KINTSUGI ODYSSEY</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" letter-spacing="-0.5">E-Portfolio</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">Interactive Next.js 16 &amp; Three.js portfolio featuring</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">animated Kintsugi seams, glassmorphism, and Matrix canvas.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="136" height="38" rx="10" fill="#0F172A" stroke="#C5A059" stroke-width="1.5" />
+      <text x="68" y="25" text-anchor="middle" fill="#E8D399">Next.js 16</text>
+
+      <rect x="150" y="0" width="136" height="38" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="218" y="25" text-anchor="middle" fill="#7DD3FC">React 19</text>
+
+      <rect x="300" y="0" width="160" height="38" rx="10" fill="#0F172A" stroke="#818CF8" stroke-width="1.5" />
+      <text x="380" y="25" text-anchor="middle" fill="#A5B4FC">Framer + 3D</text>
+    </g>
+  </g>
+
+  <!-- Right: Obsidian Glass Card Preview -->
+  <g transform="translate(680, 56)">
+    <rect x="0" y="0" width="456" height="308" rx="20" fill="#070C18" fill-opacity="0.92" stroke="#C5A059" stroke-opacity="0.7" stroke-width="2" />
+    <text x="28" y="42" fill="#E8D399" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">Aswin K J</text>
+    <text x="28" y="72" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">AI &amp; ML Engineer · Full-Stack AI Systems</text>
+    <line x1="28" y1="94" x2="428" y2="94" stroke="#1E293B" stroke-width="1.5" />
+
+    <text x="28" y="130" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">• KintsugiLine &amp; KintsugiBackground SVG</text>
+    <text x="28" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">• MatrixRain HTML5 Canvas Engine</text>
+    <text x="28" y="198" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">• CursorLight &amp; GlassCard Components</text>
+    <text x="28" y="232" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">• Direct Resume PDF &amp; Project Showcase</text>
+
+    <rect x="28" y="256" width="400" height="34" rx="8" fill="#111A30" stroke="#C5A059" stroke-opacity="0.5" stroke-width="1" />
+    <text x="228" y="279" text-anchor="middle" fill="#E8D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">aswinkj.vercel.app</text>
+  </g>
+</svg>
